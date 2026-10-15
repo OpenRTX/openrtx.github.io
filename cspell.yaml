@@ -194,6 +194,10 @@ words:
   - mimicking
   - Jitsi
   - PTSCD
+  - TC58CVG0S3HRAIG
+  - ATGM336H
+  - Allman
+  - ttwrplus
 patterns:
   - name: markdown_code_block
     pattern: /^\s*```[\s\S]*?^\s*```/gm
