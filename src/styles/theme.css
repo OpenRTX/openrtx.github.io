@@ -1,0 +1,177 @@
+/*
+ * The one stylesheet of the site: Starlight's documented Tailwind 4 set-up (without
+ * Tailwind's reset, which would undo Starlight's own), daisyUI for components, and the
+ * OpenRTX palette for both. The palette is the Standard theme of the OpenRTX UI toolkit
+ * plus the brand gold; the site is dark only, like the radio's screen.
+ */
+@layer base, starlight, theme, components, utilities;
+
+@import '@astrojs/starlight-tailwind';
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/*
+ * Only the components the home page uses. The stylesheet is on every page, and several of
+ * daisyUI's other class names (hero, stack, dropdown, toggle) are Starlight's too.
+ */
+@plugin 'daisyui' {
+  themes: false;
+  logs: false;
+  include: button, card, link, radius;
+}
+
+/* Starlight puts data-theme="dark" on <html>; the daisyUI theme takes the same name. */
+@plugin 'daisyui/theme' {
+  name: 'dark';
+  default: true;
+  prefersdark: true;
+  color-scheme: dark;
+
+  --color-base-100: #000000;
+  --color-base-200: #2c2e33;
+  --color-base-300: #3a3d42;
+  --color-base-content: #ffffff;
+  --color-primary: #fab413;
+  --color-primary-content: #000000;
+  --color-secondary: #2d7df6;
+  --color-secondary-content: #ffffff;
+  --color-accent: #e8571c;
+  --color-accent-content: #000000;
+  --color-neutral: #2c2e33;
+  --color-neutral-content: #ffffff;
+  --color-info: #2d7df6;
+  --color-info-content: #ffffff;
+  --color-success: #35c84b;
+  --color-success-content: #000000;
+  --color-warning: #f5731e;
+  --color-warning-content: #000000;
+  --color-error: #e8571c;
+  --color-error-content: #000000;
+
+  --radius-selector: 0.25rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* The same palette for Starlight's own chrome, through the starlight-tailwind mapping. */
+@theme {
+  --font-sans: Ubuntu, system-ui, sans-serif;
+  --font-mono: 'Ubuntu Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  /* Figures in the style of the radio's display: the home page's release, counts, callsigns. */
+  --font-readout: VT323, 'Ubuntu Mono', ui-monospace, monospace;
+  --color-muted: #9a9ea6;
+  --color-separator: #33363b;
+  --color-accent-200: #fab413;
+  --color-accent-600: #fab413;
+  --color-accent-900: #3a2c08;
+  --color-accent-950: #2a2006;
+  --color-gray-200: #ffffff;
+  --color-gray-300: #d0d2d6;
+  --color-gray-400: #9a9ea6;
+  --color-gray-600: #3a3d42;
+  --color-gray-700: #33363b;
+  --color-gray-800: #2c2e33;
+  --color-gray-900: #000000;
+}
+
+/*
+ * ---------------------------------------------------------------------------------
+ * Hand-written rules. Everything else on the site is Starlight, daisyUI components or
+ * Tailwind utilities; what follows is what none of them has.
+ * ---------------------------------------------------------------------------------
+ */
+
+/*
+ * Starlight leaves out Tailwind's reset, so inside app markup (`not-content`) bare
+ * buttons, links and lists start clean. In the components layer: after Starlight's own
+ * styles, before daisyUI and the utilities, which must win over it.
+ */
+@layer components {
+  .not-content :where(button, a:not(.sl-link-button)) {
+    font: inherit;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .not-content :where(button) {
+    border: 0;
+    padding: 0;
+    background: none;
+    text-align: inherit;
+  }
+
+  .not-content :where(summary) {
+    cursor: pointer;
+  }
+
+  /*
+   * Starlight's cards rotate purple, orange, green, red and blue icon tiles, colours
+   * the palette does not have: every tile is the panel grey, with a gold icon.
+   */
+  .sl-markdown-content .card {
+    --sl-card-border: var(--color-base-300);
+    --sl-card-bg: var(--color-base-200);
+  }
+
+  .sl-markdown-content .card .icon {
+    color: var(--color-primary);
+  }
+
+  /* A faint dot grid behind the radio's screen and the hero, as on display glass. */
+  .dot-grid {
+    background-image: radial-gradient(rgb(250 180 19 / 16%) 1px, transparent 1.3px);
+    background-size: 9px 9px;
+  }
+
+  /* Gold corner marks round a photo, as in a viewfinder. */
+  .corner-ticks {
+    position: relative;
+  }
+
+  .corner-ticks::before {
+    --tick: linear-gradient(var(--color-primary), var(--color-primary));
+
+    content: '';
+    position: absolute;
+    z-index: 1;
+    inset: -7px;
+    pointer-events: none;
+    background:
+      var(--tick) left top / 16px 2px no-repeat,
+      var(--tick) left top / 2px 16px no-repeat,
+      var(--tick) right top / 16px 2px no-repeat,
+      var(--tick) right top / 2px 16px no-repeat,
+      var(--tick) left bottom / 16px 2px no-repeat,
+      var(--tick) left bottom / 2px 16px no-repeat,
+      var(--tick) right bottom / 16px 2px no-repeat,
+      var(--tick) right bottom / 2px 16px no-repeat;
+  }
+
+  /*
+   * A band of colour (--band) the whole width of the window, from inside Starlight's
+   * centred column, without making the page scroll sideways.
+   */
+  .full-bleed {
+    background-color: var(--band, transparent);
+    box-shadow: 0 0 0 100vmax var(--band, transparent);
+    clip-path: inset(0 -100vmax);
+  }
+}
+
+@layer utilities {
+  /* Keyboard focus in the brand gold, after daisyUI's own rings. */
+  .not-content :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  /* daisyUI's card takes Starlight's cards too (same class name): keep them square. */
+  .sl-markdown-content .card:not(:where(.not-content *)) {
+    border-radius: 0;
+  }
+}

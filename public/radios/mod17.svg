@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Module 17. Drawn for OpenRTX in the manner of https://github.com/ranguli/openrtx-device-mockups. Its screen shows OpenRTX v0.5.0. GPL-3.0-or-later. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760">
+<rect x="110" y="88" width="700" height="584" rx="6" style="fill:#8f2421;stroke:#4f4f4f;stroke-width:6"/>
+<rect x="40" y="70" width="74" height="620" rx="16" style="fill:#2c2c2c;stroke:#4f4f4f;stroke-width:11"/>
+<rect x="806" y="70" width="74" height="620" rx="16" style="fill:#2c2c2c;stroke:#4f4f4f;stroke-width:11"/>
+<rect x="320" y="134.72" width="280" height="175" rx="14" style="fill:#272727;stroke:#0c0c0c;stroke-width:2.3"/><rect x="326" y="140.72" width="268" height="163" rx="0" style="fill:#000000"/><image x="326" y="140.72" width="268" height="163" preserveAspectRatio="xMidYMid meet" style="image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABACAIAAABdtOgoAAABSklEQVR42u3c3Y6DIBBAYd7/pd2LZneTCjgoCup3rlpq2nGO/DVASgD+WZalUrL8sr4m+1H9bbZkyC13DL70Vdm8FaPJ/syXic0kfsrrVw4X0BR8k5LNvKXWrG0W3k7AjuDjt3NIQP3FmwXU772ngHUQTQKCF88pIJjH2QWsO7cbCagHf5GAr56nqRO+RQ04EnxpNNhZwL5haOlL1k9W9lkbOwytBH/FMBQAAAAAAAAAAAAAAAAATiWydvOvpLTYy4qozgIii67r5SDgWQJSYKks+gho2u5BwCkCKl0rAWrA4wREHvlghQCAjl2CNmdA9iffd08AAQQ8vvWfedfxWyYEBKgB/pCYdd89AJzR7ulmBoy7IoW4dN5XP7wnOwRoOy8IQQH7zjUkoLkPKOU9eKwZAScK2DFhJODQ3JuAuYahwSYolU9HBl7PD5vUKBG6pGW7AAAAAElFTkSuQmCC"/>
+<text x="222" y="360.96" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:46px;font-weight:bold;fill:#ffffff">M17</text>
+<text x="719" y="344.8" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:34px;font-weight:bold;fill:#ffffff">OPN</text>
+<text x="719" y="382.8" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:34px;font-weight:bold;fill:#ffffff">RTX</text>
+<circle cx="684" cy="210.64" r="6" style="fill:#ff0000"/><text x="698" y="216.64" style="font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#ffffff">Power</text>
+<circle cx="684" cy="232.25" r="6" style="fill:#b9b9b9"/><text x="698" y="238.248" style="font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#ffffff">PTT</text>
+<circle cx="684" cy="253.86" r="6" style="fill:#b9b9b9"/><text x="698" y="259.856" style="font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#ffffff">Sync</text>
+<circle cx="684" cy="275.46" r="6" style="fill:#b9b9b9"/><text x="698" y="281.46399999999994" style="font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#ffffff">Error</text>
+<circle cx="229" cy="234" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="229" y="302" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Power</text>
+<circle cx="313" cy="415.04" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="313" y="483.04" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Escape</text>
+<circle cx="460" cy="415.04" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="460" y="483.04" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Up</text>
+<circle cx="607" cy="415.04" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="607" y="483.04" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Enter</text>
+<circle cx="313" cy="555.2" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="313" y="623.2" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Left</text>
+<circle cx="460" cy="555.2" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="460" y="623.2" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Down</text>
+<circle cx="607" cy="555.2" r="43" style="fill:none;stroke:#ffffff;stroke-width:4"/><text x="607" y="623.2" text-anchor="middle" style="font-family:FreeSans,'Liberation Sans',Arial,Helvetica,sans-serif;font-size:22px;font-weight:normal;fill:#ffffff">Right</text>
+</svg>

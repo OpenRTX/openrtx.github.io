@@ -1,0 +1,23 @@
+[
+  { "id": "cs7000", "name": "Connect Systems CS7000-M17", "drawing": "cs7000.svg", "m17": "built-in" },
+  { "id": "cs7000p", "name": "Connect Systems CS7000-M17 Plus", "drawing": "cs7000.svg", "m17": "built-in" },
+  { "id": "mod17", "name": "Module 17", "drawing": "mod17.svg", "m17": "built-in" },
+  {
+    "id": "md3x0",
+    "name": "Tytera MD-380 / MD-390",
+    "aka": "Retevis RT3 / RT8",
+    "drawing": "md3x0.svg",
+    "m17": "mod",
+    "m17Note": "UHF; VHF models receive only"
+  },
+  {
+    "id": "mduv3x0",
+    "name": "Tytera MD-UV380 / MD-UV390",
+    "aka": "Retevis RT3S",
+    "drawing": "mduv3x0.svg",
+    "m17": "mod"
+  },
+  { "id": "dm1701", "name": "Baofeng DM-1701", "aka": "Retevis RT84", "drawing": "dm1701.svg", "m17": "mod" },
+  { "id": "gd77", "name": "Radioddity GD-77", "drawing": "gd77.svg", "m17": "none" },
+  { "id": "dm1801", "name": "Baofeng DM-1801", "drawing": "dm1801.svg", "m17": "none" }
+]

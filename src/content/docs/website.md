@@ -14,7 +14,7 @@ This page discusses the basic setup for contributing to the OpenRTX website.
 
 The OpenRTX website is a _static site_. This means that content is pre-built and packaged for viewing in a browser without the need for a complex webserver or database configuration. This makes contributing to the website relatively simple, and only requires installing a few packages, many of which you may already have if you have done any kind of development before.
 
-OpenRTX uses the `docsify` static site generator, which converts Markdown files into HTML that can be rendered in a browser. This generated output is hosted on GitHub Pages.
+OpenRTX uses the [Astro](https://astro.build) static site generator with its [Starlight](https://starlight.astro.build) documentation theme, which converts Markdown files into HTML that can be rendered in a browser. This generated output is hosted on GitHub Pages.
 
 ---
 
@@ -23,14 +23,8 @@ OpenRTX uses the `docsify` static site generator, which converts Markdown files 
 In order to build and run the website locally, you must have the following packages installed (this process may be specific to your Linux distribution or operating system):
 
 - `git`
-- `nodejs`
+- `nodejs`, version 22.12 or newer
 - `npm`
-
-Once you have these installed, you will need to use `npm` to install the `docsify-cli` npm package, which provides the `docsify` command:
-
-```bash
-npm i docsify-cli -g
-```
 
 You can also install the `cspell` package to check your changes for any spelling errors:
 
@@ -50,20 +44,25 @@ git clone https://github.com/OpenRTX/openrtx.github.io
 
 ## Building and running the website
 
-Once you have cloned the repository, run the following command in the parent directory of the `openrtx.github.io/` repository:
+Once you have cloned the repository, run the following commands inside the `openrtx.github.io/` directory:
 
 ```bash
-docsify serve openrtx.github.io
+npm install
+npm run data
+npm run dev
 ```
+
+`npm install` fetches the packages used to build the website, and `npm run data` fetches the newest firmware release and the contributors shown on the home page.
+
 In your terminal output you will see the following line:
 
 ```bash
-Listening at http://localhost:3000
+Local    http://localhost:4321/
 ```
 
-Open the URL displayed in the terminal output (typically `http://localhost:3000` by default) to view your locally built version of the OpenRTX website.
+Open the URL displayed in the terminal output (typically `http://localhost:4321/` by default) to view your locally built version of the OpenRTX website.
 
-You can now make changes to the website by editing any of the Markdown (`.md`) files in the `openrtx.github.io/` directory. When a file is modified and saved, your local version of the website should update automatically and show your changes live without needing to refresh your web browser.
+You can now make changes to the website by editing any of the Markdown (`.md`) files in the `src/content/docs/` directory. When a file is modified and saved, your local version of the website should update automatically and show your changes live without needing to refresh your web browser.
 
 ---
 
@@ -71,5 +70,5 @@ You can now make changes to the website by editing any of the Markdown (`.md`) f
 To check for spelling errors, you can use the `cspell` command installed earlier. For example, to check for spelling errors in the file you are reading right now, you can run the following command inside the `openrtx.github.io/` directory:
 
 ```bash
-cspell website.md
+cspell src/content/docs/website.md
 ```

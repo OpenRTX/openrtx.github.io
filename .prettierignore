@@ -1,0 +1,12 @@
+dist/
+.astro/
+public/
+node_modules/
+package-lock.json
+playwright-report/
+test-results/
+# The pages are written by many hands; Prettier keeps to the site's own code.
+src/content/docs/**/*.md
+src/content/docs/_media/
+cspell.yaml
+.github/workflows/main.yml

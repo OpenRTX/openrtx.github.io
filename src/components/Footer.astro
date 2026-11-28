@@ -1,0 +1,34 @@
+---
+// Starlight's footer (edit link, pagination), then who the site belongs to, the
+// firmware's licence, and which commit this copy was built from. The website's own text
+// has no licence yet: that is OpenRTX/openrtx.github.io#19, and the footer says so.
+import Default from '@astrojs/starlight/components/Footer.astro';
+
+/** The site's top, with a slash at the end. */
+const top = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+/** This repository on GitHub, where a build's commit can be looked up. */
+const REPO = 'https://github.com/OpenRTX/openrtx.github.io';
+
+/** The commit this copy was built from; "unknown" when built outside a git checkout. */
+const build = __BUILD_ID__;
+const isCommit = /^[0-9a-f]{7,40}$/.test(build);
+---
+
+<Default><slot /></Default>
+<p class="licence" data-testid="site-licence">
+  © OpenRTX contributors. Firmware:{' '}
+  <a href="https://github.com/OpenRTX/OpenRTX/blob/master/LICENSE">GPL-3.0-or-later</a>. Website text: licence
+  not chosen yet, see <a href={`${REPO}/issues/19`}>#19</a>. Fonts and pictures: see the
+  <a href={`${top}credits/`}>credits</a>.{' '}
+  <span data-testid="site-build">Build {isCommit ? <a href={`${REPO}/commit/${build}`}>{build}</a> : build}.</span>
+</p>
+
+<style>
+  .licence {
+    margin-top: 1.5rem;
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-3);
+    text-align: center;
+  }
+</style>
