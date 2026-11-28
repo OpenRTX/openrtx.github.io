@@ -1,4 +1,7 @@
-# Announcing 0.4.2 Release
+---
+title: "Announcing 0.4.2 Release"
+slug: posts/2025-10-05-announcing-0.4.2-release
+---
 
 By Ryan Turner (K0RET) • 2025-10-05
 

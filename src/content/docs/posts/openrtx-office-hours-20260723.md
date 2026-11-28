@@ -1,5 +1,6 @@
-
-# Office Hours for OpenRTX meeting, 23 July 2026
+---
+title: "Office Hours for OpenRTX meeting, 23 July 2026"
+---
 
 Held on 2026-07-23T17:00Z in [https://meet.jit.si/OpenRTX](https://meet.jit.si/OpenRTX).
 

@@ -1,4 +1,6 @@
-# OpenRTX Binary CPS Format
+---
+title: "OpenRTX Binary CPS Format"
+---
 
 Authors names go here
 

@@ -1,4 +1,6 @@
-# Users guide
+---
+title: "Users guide"
+---
 
 > NOTICE: this firmware is still under significant development, this means that not all functionalities you expect from your device are yet implemented. However, contributions and testing are welcome and accepted.
 
@@ -12,7 +14,7 @@ OpenRTX nightly builds are available at these places:
 * at Phil DF5PMF's [page](https://openrtx.schinken-radio.de/nightly/) (thanks for building and hosting them!);
 * on OpenRTX [page](https://files.openrtx.org/nightly/).
 
-Finally, you can compile OpenRTX from the sources by following [these instructions](compiling.md).
+Finally, you can compile OpenRTX from the sources by following [these instructions](../compiling/).
 
 ## Flashing OpenRTX to your radio
 To flash the OpenRTX firmware on your radio, follow these steps:

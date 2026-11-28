@@ -1,4 +1,6 @@
-# Hardware documentation
+---
+title: "Hardware documentation"
+---
 
 This section collects all the information about the hardware and the OEM firmware of the supported devices, collected either through the various documents available on the internet or by reverse engineering.
 
@@ -30,17 +32,17 @@ This table provides a glance on the underlying hardware of each of the supported
 
 ### Device documentation
 
-* [Tytera MD-380(G) and MD-390(G)](hardware/md380.md)
-* [Tytera MD-UV380(G), MD-UV390, and Retevis RT3S](hardware/mduv380.md)
-* [Tytera MD-9600 (G)](hardware/md9600.md)
-* [Radioddity GD-77 and Baofeng DM-1801](hardware/gd77.md)
-* [Yaesu FT2D](hardware/ft2d.md)
-* [Ailunce HD1](hardware/hd1.md)
-* [Anytone AT-D878UV](hardware/uv878.md)
-* [LILYGO T-TWR Plus](hardware/ttwrplus.md)
-* [Radtel RT-4D](hardware/rt4d.md)
-* [Connect Systems CS7000-M17 and CS7000-M17 Plus](hardware/cs7000.md)
-* [Retevis C62](hardware/c62.md)
+* [Tytera MD-380(G) and MD-390(G)](../../hardware/md380/)
+* [Tytera MD-UV380(G), MD-UV390, and Retevis RT3S](../../hardware/mduv380/)
+* [Tytera MD-9600 (G)](../../hardware/md9600/)
+* [Radioddity GD-77 and Baofeng DM-1801](../../hardware/gd77/)
+* [Yaesu FT2D](../../hardware/ft2d/)
+* [Ailunce HD1](../../hardware/hd1/)
+* [Anytone AT-D878UV](../../hardware/uv878/)
+* [LILYGO T-TWR Plus](../../hardware/ttwrplus/)
+* [Radtel RT-4D](../../hardware/rt4d/)
+* [Connect Systems CS7000-M17 and CS7000-M17 Plus](../../hardware/cs7000/)
+* [Retevis C62](../../hardware/c62/)
 
 ### Devices without explicit doc pages
 * Anytone AT-D890UV

@@ -1,15 +1,16 @@
-# Building OpenRTX from sources
+---
+title: "Building OpenRTX from sources"
+---
 
-
-1. [Installing the basic tools](#_1-installing-the-basic-tools)
+1. [Installing the basic tools](#1-installing-the-basic-tools)
     - [Linux toolchain setup](#linux-toolchain-setup)
     - [Windows toolchain setup](#windows-toolchain-setup)
     - [MacOS toolchain setup](#macos-toolchain-setup)
-2. [Obtaining the source code](#_2-obtaining-the-source-code)
-3. [Compiling the firmware](#_3-compiling-the-firmware)
+2. [Obtaining the source code](#2-obtaining-the-source-code)
+3. [Compiling the firmware](#3-compiling-the-firmware)
     - [Compiling for a radio](#compiling-for-a-radio)
     - [Compiling the emulator](#compiling-the-emulator)
-4. [Flashing the firmware to a radio](#_4-flashing-the-firmware-to-a-radio)
+4. [Flashing the firmware to a radio](#4-flashing-the-firmware-to-a-radio)
     - [Tytera and Retevis radios](#tytera-and-retevis-radios)
     - [GD-77 and DM-1801](#gd-77-and-dm-1801)
     - [Other radios](#other-radios)
@@ -58,7 +59,7 @@ If you're targeting a TYT or Retevis radio, (i.e. the MD-380, MD-UV380, RT3, ...
 sudo apt install cmake libusb-1.0-0 libusb-1.0-0-dev
 ```
 
-To use `radio_tool` from your non-root Linux user, you need to provide the correct permissions for user-space USB access. The `99-openrtx.rules` file is in the root folder of the OpenRTX repository (see [Obtaining the source code](#_2-obtaining-the-source-code)); run these commands from there:
+To use `radio_tool` from your non-root Linux user, you need to provide the correct permissions for user-space USB access. The `99-openrtx.rules` file is in the root folder of the OpenRTX repository (see [Obtaining the source code](#2-obtaining-the-source-code)); run these commands from there:
 ```
 sudo cp 99-openrtx.rules /etc/udev/rules.d
 sudo udevadm control --reload-rules

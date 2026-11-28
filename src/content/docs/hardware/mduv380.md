@@ -1,4 +1,6 @@
-# MD-UV380
+---
+title: "MD-UV380"
+---
 
 ## Device models
 - Tytera MD-UV380

@@ -1,5 +1,6 @@
-
-# Office Hours for OpenRTX meeting, 19 October 2026
+---
+title: "Office Hours for OpenRTX meeting, 19 October 2026"
+---
 
 Held on 2026-10-19T17:00Z on Jitsi.
 

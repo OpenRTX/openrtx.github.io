@@ -1,4 +1,6 @@
-# RTXLink - OpenRTX Communication Protocol
+---
+title: "RTXLink - OpenRTX Communication Protocol"
+---
 
 This page describes `rtxlink`, the communication protocol used by the OpenRTX firmware to accomplish the following functions:
 
@@ -191,7 +193,7 @@ is set to zero and the frame is three bytes long.
 The `meminfo` command returns a list of memory descriptors, providing the information of each nonvolatile memory on the device. The memory index for the dump and flash commands is given by the order
 in which the corresponding descriptor appears in the argument list, with the first element having index 0. The memory descriptor is a binary data structure with the following format:
 
-```C
+```c
 typedef struct meminfo_t
 {
     uint32_t size;  // Size of the memory in Bytes
@@ -203,7 +205,7 @@ meminfo_t;          // sizeof(meminfo_t) == 32;
 
 Or equivalently in Rust:
 
-```Rust
+```rust
 #[derive(Copy, Clone, Debug)]
 #[repr(C, packed)]
 pub struct MemInfo {

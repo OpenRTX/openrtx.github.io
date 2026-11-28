@@ -1,4 +1,6 @@
-# Development status
+---
+title: "Development status"
+---
 
 OpenRTX is currently in active development. There will be bugs as we prioritize growth. Many features are still being built, so expect functionality to change regularly.
 

@@ -1,4 +1,6 @@
-# Non-volatile memory
+---
+title: "Non-volatile memory"
+---
 
 OpenRTX needs persistent storage to store various data such as the radio settings or current VFO parameters.
 This is implemented in the NVM subsystem.

@@ -1,3 +1,6 @@
+---
+title: "Md380 mods"
+---
 
 ## M17 on the MD-380
 We are bringing experimental M17 support to the TYT MD-380 DMR radio. However, due to technical limitations of the underlying hardware, transmitting and receiving M17 on the radio requires two small hardware modifications.
@@ -5,7 +8,7 @@ We are bringing experimental M17 support to the TYT MD-380 DMR radio. However, d
 # __WARNING__
 This guide has been updated on **1 June 2022**, if you already performed the mod before the update, you will have to perform a small modification to update your mod! \
 What has changed is the additional removal of the C556 capacitor from the RF side of the PCB, described at the end of the RF → MCU section.
-For questions join our [community chat](get_in_touch.md), or write us an [email](https://openrtx.org/#/?id=the-openrtx-project).
+For questions join our [community chat](../../get_in_touch/), or write us an [email](../../about/).
 
 ### Equipment required
 To perform the Mic → MCU and RF → MCU mods you need:

@@ -1,3 +1,7 @@
+---
+title: "Mduv380 mods"
+---
+
 ## M17 on the MD-UV380, MD-UV390, and MD-UV390Plus
 The Tytera MD-UV380 uses a HR_C6000 DMR baseband, that cannot be repurposed to run M17.
 M17 can be encoded and decoded by using the radio MCU, to do so we need to ensure to have the
@@ -13,7 +17,7 @@ There are two audio paths that require some hardware modifications:
 This guide has been updated on **18 September 2021**, if you already performed the mod before the update, you will have to perform a small modification to update your mod! \
 The changes between the old and the new mod are **highlighted in bold**, so check if they match the state of your hardware.
 What has changed between the old mod and the new mod is the value and position of the resistor, and the additional removal of a capacitor.
-For questions join our [community chat](get_in_touch.md), or write us an [email](https://openrtx.org/#/?id=the-openrtx-project).
+For questions join our [community chat](../../get_in_touch/), or write us an [email](../../about/).
 
 ### Equipment required
 To perform the Mic → MCU and RF → MCU mods you need:

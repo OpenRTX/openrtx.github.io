@@ -1,4 +1,6 @@
-# Contributing to the OpenRTX website
+---
+title: "Contributing to the OpenRTX website"
+---
 
 This page discusses the basic setup for contributing to the OpenRTX website.
 

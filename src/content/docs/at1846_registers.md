@@ -1,4 +1,6 @@
-# AT1846S register table
+---
+title: "AT1846S register table"
+---
 
 ##### 0x04
  bit | function                          |            notes

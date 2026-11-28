@@ -1,4 +1,6 @@
-# Ailunce HD1
+---
+title: "Ailunce HD1"
+---
 
 ## Specifications
 

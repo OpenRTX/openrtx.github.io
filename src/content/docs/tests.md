@@ -1,3 +1,7 @@
+---
+title: "Tests"
+---
+
 When working on OpenRTX we often need to test some features or to execute some standalone programs without running the main OpenRTX code.
 To do so we use the so called **platform tests** that can be used for example to dump the calibration data of a radio.
 

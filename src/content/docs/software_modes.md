@@ -1,4 +1,6 @@
-# Software Modes
+---
+title: "Software Modes"
+---
 
 Ham radios supporting digital modes like DMR or D-Star usually perform the decoding and encoding of
 these modes by using a digital signal processing (or DSP) chip.

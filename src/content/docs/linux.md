@@ -1,4 +1,6 @@
-# Testing on Linux
+---
+title: "Testing on Linux"
+---
 
 While it poses limited to no utility for users, the Linux build may be very helpful for developers. 
 
@@ -52,7 +54,7 @@ meson compile -C build_linux openrtx_linux
 
 In this example, a receive screen with callsign OPNRTX is expected:
 
-![Example demodulation](../_media/linux_emulator_baseband_demod.png)
+![Example demodulation](./_media/linux_emulator_baseband_demod.png)
 
 **Note:** Since the Linux build has no audio driver, it is not expected that received audio can be heard.
 

@@ -1,4 +1,6 @@
-# Radtel RT-4D
+---
+title: "Radtel RT-4D"
+---
 
 ## Specifications
 * MCU: AT32F423CCT7

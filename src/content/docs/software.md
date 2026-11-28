@@ -1,4 +1,6 @@
-# OpenRTX
+---
+title: "OpenRTX"
+---
 
 OpenRTX software architecture documentation
 
@@ -66,7 +68,7 @@ The OpenRTX threads communicate between them by using _event queues_ and _shared
 
 This diagram shows the interaction between threads, queues and shared states.
 
-![OpenRTX Thread Diagram](_media/thread_diagram.svg)
+![OpenRTX Thread Diagram](./_media/thread_diagram.svg)
 
 Some OpenRTX threads are _event-based_, other are executed at _regular intervals_, see the
 following table for details
@@ -87,7 +89,7 @@ Below is provided a list of the interfaces files with a short description: the c
 - `delays.h`: Interface for adding time delays in the code
 - `gpio.h`: Interface for configuring and using GPIO pins
 - `graphics.h`: Interface for drawing and writing on a screen
-- `nvmem.h`: Interface for reading and writing to the external non volatile memory, documented [here](./NVM.md).
+- `nvmem.h`: Interface for reading and writing to the external non volatile memory, documented [here](../nvm/).
 - `radio.h`: Interface to interact with RF hardware
 - `display.h`: Interface for low-level display setup and access
 - `gps.h`: Interface for reading location data from GPS modules
@@ -103,8 +105,7 @@ In any case, the low level drivers provide a means to determine if the controlle
 
 As an example, let us consider the display driver's function to check if rendering is in progress:
 
-```C
-
+```c
 [...]
 
 bool inProgress = false;

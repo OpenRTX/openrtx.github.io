@@ -1,4 +1,6 @@
-# Documentation repository
+---
+title: "Documentation repository"
+---
 
 This page collects all the available documentation about both radios and their internal components.
 

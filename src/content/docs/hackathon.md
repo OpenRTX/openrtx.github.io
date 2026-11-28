@@ -1,4 +1,6 @@
-# OpenRTX Hackathon on Friday, Jan 31. just before FOSDEM
+---
+title: "OpenRTX Hackathon on Friday, Jan 31. just before FOSDEM"
+---
 
 We will hold an OpenRTX hackathon at Brussels Hackerspace on
 Friday, January 31 just before FOSDEM.

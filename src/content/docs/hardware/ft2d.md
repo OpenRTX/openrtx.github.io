@@ -1,5 +1,7 @@
-# Yaesu FT2D
- 
+---
+title: "Yaesu FT2D"
+---
+
 ## Device models
 - Yaesu FT2D[RE]
 

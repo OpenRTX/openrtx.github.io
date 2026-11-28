@@ -1,4 +1,6 @@
-# Peripheral allocation table
+---
+title: "Peripheral allocation table"
+---
 
 This page provides an overview on which hardware peripherals are used by the OpenRTX firmware on the various platforms.
 
