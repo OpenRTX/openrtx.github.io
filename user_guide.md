@@ -26,8 +26,8 @@ To flash the OpenRTX firmware on your radio, follow these steps:
 
 
 * **Flash OpenRTX**
-    * On Linux you can use [radio_tool](https://github.com/v0l/radio_tool).
-    * On Windows you can use the radio's manufacturer firmware upgrade tool.
+    * On Linux and Windows you can use [radio_tool](https://github.com/v0l/radio_tool).
+    * On Windows you can also use the radio's manufacturer firmware upgrade tool.
 
 * **Enjoy**
 
