@@ -1,0 +1,41 @@
+{
+  "name": "openrtx-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The OpenRTX website, openrtx.org: Astro and Starlight.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "data": "node scripts/community.mjs --out public",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run --dir scripts",
+    "links": "node scripts/links.mjs",
+    "e2e": "playwright test",
+    "check": "npm run format:check && npm test"
+  },
+  "dependencies": {
+    "@fontsource/ubuntu": "^5.3.0",
+    "@fontsource/ubuntu-mono": "^5.3.0",
+    "@fontsource/vt323": "^5.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "@astrojs/starlight-tailwind": "^5.0.0",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "astro": "^7.4.13",
+    "daisyui": "^5.8.3",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0",
+    "vitest": "^5.1.1"
+  }
+}

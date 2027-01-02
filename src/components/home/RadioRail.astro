@@ -1,0 +1,35 @@
+---
+// The radios with firmware in the newest OpenRTX release, with what each needs for M17.
+// They are listed in src/data/radios.json and drawn in public/radios/, until each has a photo.
+import { m17Label, radios, top } from '../../home.ts';
+---
+
+<ul class="not-content m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(11rem,1fr))] gap-4 p-0" data-testid="home-radios">
+  {
+    radios.map((radio) => (
+        <li>
+          <div
+            class="card card-border h-full overflow-hidden border-base-200 bg-[#0c0d0f]"
+            data-testid={`home-radio-${radio.id}`}
+          >
+            <span class="dot-grid flex h-48 items-center justify-center border-b border-base-200">
+              <img src={`${top}radios/${radio.drawing}`} alt="" class="h-40 max-w-[80%] object-contain" loading="lazy" />
+            </span>
+            <span class="flex flex-col gap-1.5 p-4">
+              <b class="text-base leading-snug text-white">{radio.name}</b>
+              {radio.aka && <span class="text-sm text-gray-400">{radio.aka}</span>}
+              <span
+                class:list={[
+                  'font-mono text-xs tracking-wider uppercase',
+                  radio.m17 === 'built-in' ? 'text-success' : radio.m17 === 'mod' ? 'text-warning' : 'text-gray-400',
+                ]}
+                data-testid="home-m17"
+              >
+                {radio.m17 === 'built-in' ? '●' : '○'} {m17Label(radio)}
+              </span>
+            </span>
+          </div>
+        </li>
+    ))
+  }
+</ul>

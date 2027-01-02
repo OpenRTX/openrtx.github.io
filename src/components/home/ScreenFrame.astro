@@ -1,0 +1,39 @@
+---
+// The main screen of the OpenRTX v0.5.0 release, in a frame like the radio's. The pictures
+// in public/screens/ (GPL-3.0-or-later) are the release's own: build tag v0.5.0's emulator
+// (`openrtx_linux`), then type `screenshot fm.bmp` in its shell. The drawings in
+// public/radios/ show captures made the same way. Take them again when a release changes
+// the main screen. Scaled by whole steps with hard pixels, so it looks like the display.
+import { top } from '../../home.ts';
+
+interface Props {
+  /** What the radio is tuned to: an FM or an M17 channel. */
+  kind: 'fm' | 'm17';
+  /** How many screen pixels each image pixel takes, a whole number; at most 2 on phones. */
+  scale?: number;
+  /** A short line under the screen, or none. */
+  caption?: string;
+}
+
+const { kind, scale = 2, caption } = Astro.props;
+const size = { width: 160, height: 128 };
+const alt = `OpenRTX's main screen: the time, the battery, ${kind === 'fm' ? 'FM' : 'M17 to ALL'}, 430.000 MHz and the signal meter`;
+---
+
+<figure
+  class="not-content m-0 inline-flex max-w-full flex-col gap-2 rounded-2xl border border-base-300 bg-base-200 p-3 shadow-[inset_0_0_0_6px_#0a0a0b,0_24px_60px_rgb(0_0_0/0.7)]"
+  data-testid={`screen-${kind}`}
+>
+  <div class="dot-grid rounded-lg bg-black p-3">
+    <img
+      src={`${top}screens/${kind}.png`}
+      {alt}
+      width={size.width * scale}
+      height={size.height * scale}
+      style={`--phone:${size.width * Math.min(scale, 2)}px;--wide:${size.width * scale}px`}
+      class="block h-auto w-(--phone) max-w-none sm:w-(--wide) [image-rendering:pixelated]"
+      loading="lazy"
+    />
+  </div>
+  {caption && <figcaption class="px-1 font-mono text-xs tracking-widest text-gray-400 uppercase">{caption}</figcaption>}
+</figure>

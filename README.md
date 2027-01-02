@@ -1,45 +1,53 @@
-# The OpenRTX project
+# openrtx.org
 
-OpenRTX is a free and open source firmware for digital ham radios created and maintained by:
+The website of [OpenRTX](https://github.com/OpenRTX/OpenRTX), free and open source
+firmware for digital ham radios. The pages are in
+[`src/content/docs/`](src/content/docs/): the about page that used to be this README is
+[`about.md`](src/content/docs/about.md).
 
-* Niccolò Izzo IU2KIN n@izzo.sh
-* Silvano Seva IU2KWO silseva@fastwebnet.it
-* Federico Amedeo Izzo IU2NUO federico@izzo.pro
-* Frederik Saraci IU2NRO frederik.saraci@gmail.com
+To change a page, see [CONTRIBUTING.md](CONTRIBUTING.md), or the site's own
+[Help improve this site](https://openrtx.org/contribute/) page.
 
-The firmware is designed with a top-down approach with the objectives of modularity, flexibility and high performance.\
-Currently, it targets the following devices:
+## Building the site
 
-* Tytera MD-380/390
-* Tytera MD-UV380/390
-* Tytera TYT MD-9600
-* Radioddity GD-77
-* Baofeng DM-1801
-* M17 project's Module17
-* Talkpod A36Plus MAX
-* Connect Systems CS7000-M17 and CS7000-M17 Plus
+The site is built with [Astro](https://astro.build) and
+[Starlight](https://starlight.astro.build). It needs Node.js 22.12 or newer.
 
+```sh
+npm install
+npm run data      # the newest release and the contributors, for the home page
+npm run dev       # a live preview at http://localhost:4321/
+npm run build     # the site, in dist/
+```
 
-The development status of the project is summarised in [this page](dev_status.md), while all the source code is available on the OpenRTX's [GitHub repository](https://github.com/OpenRTX/OpenRTX).
+`npm run data` asks GitHub for the firmware's newest release, stars, and contributors with
+their pictures. The site builds without them; when GitHub does not answer, the last copy (in
+`~/.cache/openrtx-website`) is used, or the home page leaves them out.
 
-A guide on how to flash the firmware on your device is available in [users' guide](user_guide.md) page, while the [developers' page](developers_guide.md) contains information about how to set up the compilation toolchain, as well as some details about the firmware's internal structure.
+### Checks
 
-If you are interested in keeping updated with the latest news or you want to join the community chat, you can find all the coordinates in [dedicated page](get_in_touch.md).
-<br><br>
+```sh
+npm run check                         # formatting and unit tests
+SITE_BASE=/sub/path/ npm run build    # a build for a sub-path, as the browser tests expect
+SITE_BASE=/sub/path/ npm run links    # the built site's own links
+npx playwright install chromium
+SITE_BASE=/sub/path/ npm run e2e      # the browser tests
+```
 
+### Looking at a pull request
 
-#### Acknowledgments:
+Each pull request's `site` run has the built site attached for 14 days, as `site-preview`
+under **Artifacts** on the run's page. Download and unzip it, then serve the folder:
 
-All this was made possible by the huge reverse engineering effort of Travis Goodspeed and of all the contributors of [md380tools](https://github.com/travisgoodspeed/md380tools), which provided a valuable starting point when we took our first steps with the MD-380.
+```sh
+python3 -m http.server 8000 --directory site-preview    # http://localhost:8000/
+```
 
-Thanks to Roger Clark VK3KYY and all the contributors of the [OpenGD77](http://opengd77.com/) project which both inspired this project and, as a precursor, provided a working code example for the GD77 radio family.
+### Publishing
 
-Warm thanks also go to Wojciech Kaczmarski SP5WWP and the [M17](https://m17project.org) community for collaboration and support given during the long process of implementing the M17 protocol in our firmware.
-
-Also thanks for donating hardware to the project to:
-* M17 Project
-* laurivosandi
-* Ronald PD1ACF
-* smeegle5000
-
-And, last but not least, thanks to everyone who donated via [LiberaPay](https://liberapay.com/OpenRTX/donate).
+`.github/workflows/site.yml` builds and tests every pull request, and on `master`
+publishes the site to GitHub Pages. `SITE_BASE`, the path the site is served under, comes
+from Pages: `/` on openrtx.org, `/<repository>/` on a fork. The Pages source in the
+repository's settings must be "GitHub Actions" **before** this workflow reaches `master`:
+with "Deploy from a branch", Pages would serve these source files in place of the site.
+A weekly run picks up a new firmware release.

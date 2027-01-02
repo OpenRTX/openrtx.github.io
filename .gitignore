@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+test-results/
+playwright-report/
+# Written at build time by scripts/community.mjs.
+public/community/
